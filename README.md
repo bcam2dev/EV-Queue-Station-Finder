@@ -8,7 +8,7 @@ Powered by a **two-stage Hybrid LSTM + XGBoost architecture**, **M/M/c Erlang-C 
 
 > **[🔗 Live Interactive App on Hugging Face Spaces](#)** *(Replace `#` with your live Space URL after deploying)*
 
-![ChargeSmart Dashboard](assets/dashboard.png)
+![ChargeSmart Dashboard](assets/Dashboard.png)
 
 ---
 
