@@ -1,13 +1,4 @@
----
-title: ChargeSmart — EV Demand & Queue Navigator
-emoji: ⚡
-colorFrom: green
-colorTo: blue
-sdk: streamlit
-sdk_version: 1.60.0
-app_file: app.py
-pinned: false
----
+
 
 # ⚡ ChargeSmart (VoltGrid AI) — EV Demand & Queue Navigator
 
