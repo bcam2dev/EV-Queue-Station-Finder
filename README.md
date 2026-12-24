@@ -6,7 +6,7 @@ An end-to-end geospatial and temporal machine learning system that forecasts **E
 
 Powered by a **two-stage Hybrid LSTM + XGBoost architecture**, **M/M/c Erlang-C queuing theory**, and **Haversine KDTree spatial indexing**, ChargeSmart recommends optimal charging stations by minimizing total trip delay (`Drive Time + Queue Wait`).
 
-> **[🔗 Live Interactive App on Hugging Face Spaces](#)** *(Replace `#` with your live Space URL after deploying)*
+> **[🔗 Live Interactive App ](#)** *(https://ev-queue-station-finder-247.streamlit.app/)*
 
 ![ChargeSmart Dashboard](assets/Dashboard.png)
 
